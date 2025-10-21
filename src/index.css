@@ -1,0 +1,70 @@
+@import "tailwindcss";
+/* .head{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    color: black;
+    padding-left: 20px;
+    height: 60px;
+    box-shadow: 0 1px 2.5px black;
+    border-radius: 5px;
+    border: 5px 5px white;
+
+}
+.mod{
+    margin-right: 50%;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+
+}
+.black{color: black;}
+.black{color: black;}
+.black{color: black;}
+.black{color: black;}
+.black{color: black;}
+.black{color: black;}
+.blue{color: blue;}
+
+.light{
+    background-color: white;
+    color: black;
+}
+
+.dark{
+    background-color: black;
+    color: white;
+} */
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.light{
+    background-color: white;
+    height: 100vh;
+    color: black;
+}
+.dark{
+    background-color: black;
+    height: 100vh;
+    color: white;
+
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    background-color: rgba(255, 166, 0, 0.646);
+}
+nav ul {
+    display: flex;
+    gap: 32px;
+}
+ul li {
+    list-style-type: none;
+}
